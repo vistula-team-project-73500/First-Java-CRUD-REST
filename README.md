@@ -114,7 +114,7 @@ curl http://localhost:8080/api/exercises/statistics
 
 ## Screenshots
 
-Screenshots demonstrating the application and API tests should be placed in the `doc/` directory, including:
+Screenshots demonstrating the application and API tests placed in the `doc/` directory, including:
 
 - application running locally,
 - successful GET, POST, PUT, DELETE requests,
@@ -123,8 +123,6 @@ Screenshots demonstrating the application and API tests should be placed in the 
 - statistics endpoint working correctly.
 
 ## Collaboration Pull Requests
-
-Replace the links below with the actual merged Pull Request URLs:
 
 - My Pull Request to partner's repository: [ADD_LINK_HERE](ADD_LINK_HERE)
 - Partner's Pull Request to my repository: [ADD_LINK_HERE](ADD_LINK_HERE)
