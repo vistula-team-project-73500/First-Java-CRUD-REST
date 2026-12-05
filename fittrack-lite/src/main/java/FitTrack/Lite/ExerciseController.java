@@ -38,14 +38,6 @@ public class ExerciseController {
         return ResponseEntity.ok(exercises);
     }
 
-    @GetMapping("/statistics")
-    public ResponseEntity<Map<String, Object>> getStatistics() {
-        Map<String, Object> stats = new LinkedHashMap<>();
-        stats.put("totalExercises", repository.count());
-        stats.put("contributorStudentId", "72786");
-        return ResponseEntity.ok(stats);
-    }
-
     @GetMapping("/{id}")
     public ResponseEntity<Exercise> getExerciseById(@PathVariable Long id) {
         return repository.findById(id)
