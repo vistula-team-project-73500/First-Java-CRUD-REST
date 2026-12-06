@@ -124,5 +124,5 @@ Screenshots demonstrating the application and API tests placed in the `doc/` dir
 
 ## Collaboration Pull Requests
 
-- My Pull Request to partner's repository: [ADD_LINK_HERE](ADD_LINK_HERE)
-- Partner's Pull Request to my repository: https://github.com/vistula-team-project-73500/First-Java-CRUD-REST/pull/1/
+- [My Pull Request to partner's repository](https://github.com/72786-Rudzenia/First-Java-CRUD-REST/pull/2)
+- [Partner's Pull Request to my repository](https://github.com/vistula-team-project-73500/First-Java-CRUD-REST/pull/1)
